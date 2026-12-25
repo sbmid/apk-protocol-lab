@@ -28,15 +28,16 @@
 
 ## Catalog
 
-| Project | Base / Package | Capabilities | Status | Module |
-| --- | --- | --- | --- | --- |
-| **Sea War: Uboat Raid** | `com.bw.ud.googleplay` | Guest login, player search, cross-server stalk, stats, power ranklist, alliance & members, server list | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`sea-war-uboat-raid-go`](./sea-war-uboat-raid-go) |
-| **Free Fire** | `com.dts.freefireth` | Guest register, login (JWT), fuzzy search, full profile stalk, cross-cluster lookup (`IND`/`EUROPE`/`US`), version check | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`free-fire-go`](./free-fire-go) |
-| **Hatsu Komik** | `https://new.hatsu.to/` | Home sections, genres, quick/title search, catalog filters, browse by genre, detail, chapter list & CDN images | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`hatsu-komik-go`](./hatsu-komik-go) |
-| **Mindgrasp** | `https://www.mindgrasp.ai/` | Tools catalog (15 live), summarizer, transcriber, notes, flashcards, quiz, paraphraser, grammar, math solver, essay/thesis/academic writer | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`mindgrasp-go`](./mindgrasp-go) |
-| **iNews** | `https://www.inews.id/` | RSS & channel feeds, sitemap (177), search news, audio MP3 extraction, live TV embed (iNews) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`inews-go`](./inews-go) |
-| **Kompas** | `https://www.kompas.com/` | Sitemap (51), most commented (JSON), jadwal sholat (daily & monthly), channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`kompas-go`](./kompas-go) |
-| **Freemake** | `https://m.freemake.com/free_video_downloader_keen/` | Resolve YouTube video, metadata & thumbnail, MP4/M4A download URLs by quality, ID extractor | ![Status](https://img.shields.io/badge/status-egress--dependent-d29922?style=flat-square) | [`freemake-go`](./freemake-go) |
+| Project | Capabilities | Status | Module |
+| --- | --- | --- | --- |
+| **Sea War: Uboat Raid** | Guest login, player search, cross-server stalk, stats, power ranklist, alliance & members, server list | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`sea-war-uboat-raid-go`](./sea-war-uboat-raid-go) |
+| **Free Fire** | Guest register, login (JWT), fuzzy search, full profile stalk, cross-cluster lookup (`IND`/`EUROPE`/`US`), version check | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`free-fire-go`](./free-fire-go) |
+| **Hatsu Komik** | Home sections, genres, quick/title search, catalog filters, browse by genre, detail, chapter list & CDN images | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`hatsu-komik-go`](./hatsu-komik-go) |
+| **Mindgrasp** | Tools catalog (15 live), summarizer, transcriber, notes, flashcards, quiz, paraphraser, grammar, math solver, essay/thesis/academic writer | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`mindgrasp-go`](./mindgrasp-go) |
+| **iNews** | RSS & channel feeds, sitemap (177), search news, audio MP3 extraction, live TV embed (iNews) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`inews-go`](./inews-go) |
+| **Kompas** | Sitemap (51), most commented (JSON), jadwal sholat (daily & monthly), channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`kompas-go`](./kompas-go) |
+| **Freemake** | Resolve YouTube video, metadata & thumbnail, MP4/M4A download URLs by quality, ID extractor | ![Status](https://img.shields.io/badge/status-egress--dependent-d29922?style=flat-square) | [`freemake-go`](./freemake-go) |
+| **YTDownloaderHub** | Facebook/Instagram/Twitter/Pinterest/Reddit video download, MP3/M4A audio, job status/cancel | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ytdownloaderhub-go`](./ytdownloaderhub-go) |
 
 ---
 
