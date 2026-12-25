@@ -40,6 +40,7 @@
 | **YTDownloaderHub** | Facebook/Instagram/Twitter/Pinterest/Reddit video download, MP3/M4A audio, job status/cancel | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ytdownloaderhub-go`](./ytdownloaderhub-go) |
 | **ImageTools.org** | Extract images API (gallery/Pinterest/Reddit/Twitter), YouTube thumbnails, local PNG ops (grayscale/negate/sepia/threshold/compress) | ![Status](https://img.shields.io/badge/status-partial%20(522)-d29922?style=flat-square) | [`imagetools-go`](./imagetools-go) |
 | **YLnime** | Anime detail, episode list, MP4 streams (`360p`–`1080p`) with link decoder | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ylnime-go`](./ylnime-go) |
+| **CNN Indonesia** | RSS & channel feeds, sitemap index, channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`cnnindonesia-go`](./cnnindonesia-go) |
 
 ---
 
