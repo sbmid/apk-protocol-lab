@@ -1,0 +1,7 @@
+*.exe
+*.apk
+*.xapk
+*.log
+.env
+node_modules/
+.DS_Store
