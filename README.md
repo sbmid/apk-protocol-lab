@@ -34,6 +34,7 @@
 | **Free Fire** | `com.dts.freefireth` | Guest register, login (JWT), fuzzy search, full profile stalk, cross-cluster lookup (`IND`/`EUROPE`/`US`), version check | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`free-fire-go`](./free-fire-go) |
 | **Hatsu Komik** | `https://new.hatsu.to/` | Home sections, genres, quick/title search, catalog filters, browse by genre, detail, chapter list & CDN images | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`hatsu-komik-go`](./hatsu-komik-go) |
 | **Mindgrasp** | `https://www.mindgrasp.ai/` | Tools catalog (15 live), summarizer, transcriber, notes, flashcards, quiz, paraphraser, grammar, math solver, essay/thesis/academic writer | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`mindgrasp-go`](./mindgrasp-go) |
+| **iNews** | `https://www.inews.id/` | RSS & channel feeds, sitemap (177), search news, audio MP3 extraction, live TV embed (iNews) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`inews-go`](./inews-go) |
 
 ---
 
