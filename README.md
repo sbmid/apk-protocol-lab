@@ -50,6 +50,7 @@
 | **Summoners War** | Encrypted gateway (AES-128-CBC + zlib), server discovery (6 regions), version info, server status | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`summonerswar-go`](./summonerswar-go) |
 | **Doomsday: Last Survivors** | GPC HMAC-SHA256 guest login & protocol opcodes map | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`doomsday-go`](./doomsday-go) |
 | **Weathernews** | News topics, tab menu, live camera detail, regional forecast video URLs | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`weathernews-go`](./weathernews-go) |
+| **SaveFrom** | HMAC-SHA256 v2 request signing & URL converter (`api-wh.savefrom.co.id`) | ![Status](https://img.shields.io/badge/status-sign--check-d29922?style=flat-square) | [`savefrom-go`](./savefrom-go) |
 
 ---
 
