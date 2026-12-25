@@ -42,6 +42,7 @@
 | **YLnime** | Anime detail, episode list, MP4 streams (`360p`–`1080p`) with link decoder | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ylnime-go`](./ylnime-go) |
 | **CNN Indonesia** | RSS & channel feeds, sitemap index, channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`cnnindonesia-go`](./cnnindonesia-go) |
 | **SEOmator** | 25 SEO tools: DA/PA, backlinks, keywords, SERP, AI Overview/Mode, meta tags, redirect, robots, sitemap, crawl, schema, slug | ![Status](https://img.shields.io/badge/status-endpoint--check-d29922?style=flat-square) | [`seomator-go`](./seomator-go) |
+| **Google Finance** | Quote URL builder, search suggestions, finance news search (Google News RSS) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`google-finance-go`](./google-finance-go) |
 
 ---
 
