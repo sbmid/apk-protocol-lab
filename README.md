@@ -45,6 +45,7 @@
 | **Google Finance** | Quote URL builder, search suggestions, finance news search (Google News RSS) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`google-finance-go`](./google-finance-go) |
 | **NontonAnime** | Anime detail, episode list & downloads, stream embed & decoded direct MP4 | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`nontonanime-go`](./nontonanime-go) |
 | **Unison League** | Anonymous Limipedia equip & ability catalogs (guest stalk/guild require caller config) | ![Status](https://img.shields.io/badge/status-dns--check-d29922?style=flat-square) | [`unisonleague-go`](./unisonleague-go) |
+| **Anime Play** | Random anime, anime detail, episode MP4/embed/download links | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`anime-play-go`](./anime-play-go) |
 
 ---
 
