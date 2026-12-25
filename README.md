@@ -52,6 +52,7 @@
 | **Weathernews** | News topics, tab menu, live camera detail, regional forecast video URLs | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`weathernews-go`](./weathernews-go) |
 | **SaveFrom** | HMAC-SHA256 v2 request signing & URL converter (`api-wh.savefrom.co.id`) | ![Status](https://img.shields.io/badge/status-sign--check-d29922?style=flat-square) | [`savefrom-go`](./savefrom-go) |
 | **Pintarnya** | Search jobs, filters, similar/employer jobs, categories, locations, suggestions, home sections | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`pintarnya-go`](./pintarnya-go) |
+| **Lahelu** | Search meme, hashtag/topic/user posts, stalk account, topics, comments & replies, trending categories | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`lahelu-go`](./lahelu-go) |
 
 ---
 
