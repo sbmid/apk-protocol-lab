@@ -46,6 +46,7 @@
 | **NontonAnime** | Anime detail, episode list & downloads, stream embed & decoded direct MP4 | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`nontonanime-go`](./nontonanime-go) |
 | **Unison League** | Anonymous Limipedia equip & ability catalogs (guest stalk/guild require caller config) | ![Status](https://img.shields.io/badge/status-dns--check-d29922?style=flat-square) | [`unisonleague-go`](./unisonleague-go) |
 | **Anime Play** | Random anime, anime detail, episode MP4/embed/download links | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`anime-play-go`](./anime-play-go) |
+| **Real Y2Mate** | Resolve YouTube MP3/MP4, search, playlist, oEmbed metadata, DMCA & app policy check | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`real-y2mate-go`](./real-y2mate-go) |
 
 ---
 
