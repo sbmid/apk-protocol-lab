@@ -49,6 +49,7 @@
 | **Real Y2Mate** | Resolve YouTube MP3/MP4, search, playlist, oEmbed metadata, DMCA & app policy check | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`real-y2mate-go`](./real-y2mate-go) |
 | **Summoners War** | Encrypted gateway (AES-128-CBC + zlib), server discovery (6 regions), version info, server status | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`summonerswar-go`](./summonerswar-go) |
 | **Doomsday: Last Survivors** | GPC HMAC-SHA256 guest login & protocol opcodes map | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`doomsday-go`](./doomsday-go) |
+| **Weathernews** | News topics, tab menu, live camera detail, regional forecast video URLs | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`weathernews-go`](./weathernews-go) |
 
 ---
 
