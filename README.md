@@ -90,10 +90,10 @@ go build -o app .
 
 ## Standards & Conventions
 
-- **Go Only** — All modules in this monorepo are implemented exclusively in Go.
-- **Zero Dependencies** — Prefer Go standard library implementations over external packages.
-- **Documented & Logged** — Every module includes an English `README.md` with its feature list, API reference, and real example output logs.
-- **Clean Git History** — Compiled binaries (`*.exe`), APK archives (`*.apk`, `*.xapk`), logs, and `.env` files are excluded via `.gitignore`.
+- **Go Only** | All modules in this monorepo are implemented exclusively in Go.
+- **Zero Dependencies** | Prefer Go standard library implementations over external packages.
+- **Documented & Logged** | Every module includes an English `README.md` with its feature list, API reference, and real example output logs.
+- **Clean Git History** | Compiled binaries (`*.exe`), APK archives (`*.apk`, `*.xapk`), logs, and `.env` files are excluded via `.gitignore`.
 
 ---
 
