@@ -36,6 +36,7 @@
 | **Mindgrasp** | `https://www.mindgrasp.ai/` | Tools catalog (15 live), summarizer, transcriber, notes, flashcards, quiz, paraphraser, grammar, math solver, essay/thesis/academic writer | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`mindgrasp-go`](./mindgrasp-go) |
 | **iNews** | `https://www.inews.id/` | RSS & channel feeds, sitemap (177), search news, audio MP3 extraction, live TV embed (iNews) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`inews-go`](./inews-go) |
 | **Kompas** | `https://www.kompas.com/` | Sitemap (51), most commented (JSON), jadwal sholat (daily & monthly), channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`kompas-go`](./kompas-go) |
+| **Freemake** | `https://m.freemake.com/free_video_downloader_keen/` | Resolve YouTube video, metadata & thumbnail, MP4/M4A download URLs by quality, ID extractor | ![Status](https://img.shields.io/badge/status-egress--dependent-d29922?style=flat-square) | [`freemake-go`](./freemake-go) |
 
 ---
 
