@@ -41,6 +41,7 @@
 | **ImageTools.org** | Extract images API (gallery/Pinterest/Reddit/Twitter), YouTube thumbnails, local PNG ops (grayscale/negate/sepia/threshold/compress) | ![Status](https://img.shields.io/badge/status-partial%20(522)-d29922?style=flat-square) | [`imagetools-go`](./imagetools-go) |
 | **YLnime** | Anime detail, episode list, MP4 streams (`360p`–`1080p`) with link decoder | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ylnime-go`](./ylnime-go) |
 | **CNN Indonesia** | RSS & channel feeds, sitemap index, channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`cnnindonesia-go`](./cnnindonesia-go) |
+| **SEOmator** | 25 SEO tools: DA/PA, backlinks, keywords, SERP, AI Overview/Mode, meta tags, redirect, robots, sitemap, crawl, schema, slug | ![Status](https://img.shields.io/badge/status-endpoint--check-d29922?style=flat-square) | [`seomator-go`](./seomator-go) |
 
 ---
 
