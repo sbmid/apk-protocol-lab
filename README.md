@@ -38,6 +38,7 @@
 | **Kompas** | Sitemap (51), most commented (JSON), jadwal sholat (daily & monthly), channels constant | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`kompas-go`](./kompas-go) |
 | **Freemake** | Resolve YouTube video, metadata & thumbnail, MP4/M4A download URLs by quality, ID extractor | ![Status](https://img.shields.io/badge/status-egress--dependent-d29922?style=flat-square) | [`freemake-go`](./freemake-go) |
 | **YTDownloaderHub** | Facebook/Instagram/Twitter/Pinterest/Reddit video download, MP3/M4A audio, job status/cancel | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ytdownloaderhub-go`](./ytdownloaderhub-go) |
+| **ImageTools.org** | Extract images API (gallery/Pinterest/Reddit/Twitter), YouTube thumbnails, local PNG ops (grayscale/negate/sepia/threshold/compress) | ![Status](https://img.shields.io/badge/status-partial%20(522)-d29922?style=flat-square) | [`imagetools-go`](./imagetools-go) |
 
 ---
 
