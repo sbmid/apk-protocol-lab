@@ -54,6 +54,7 @@
 | **Pintarnya** | Search jobs, filters, similar/employer jobs, categories, locations, suggestions, home sections | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`pintarnya-go`](./pintarnya-go) |
 | **Lahelu** | Search meme, hashtag/topic/user posts, stalk account, topics, comments & replies, trending categories | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`lahelu-go`](./lahelu-go) |
 | **Pixel Starships** | Latest version, alliance ranking, star systems catalog (XML API) | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`pixelstarships-go`](./pixelstarships-go) |
+| **Galaxy Arena Space Battles** | PlayFab guest login, exact player search, stalk stats, leaderboards (Arena/Level/Victories), catalog, server time | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`galaxy-arena-go`](./galaxy-arena-go) |
 
 ---
 
