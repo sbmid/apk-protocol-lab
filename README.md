@@ -2,7 +2,7 @@
 
 # apk-protocol-lab
 
-**Lightweight, zero-dependency Go protocol clients derived from Android APK & API reverse engineering.**
+**Lightweight, zero-dependency Go protocol clients derived from Android APK & Web API reverse engineering.**
 
 [![Go Version](https://img.shields.io/badge/Go-%3E%3D%201.21-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Zero-2EA043?style=flat-square)](./README.md)
@@ -15,7 +15,7 @@
 
 ## Overview
 
-`apk-protocol-lab` is a Go-only monorepo collecting clean, standalone, zero-dependency clients for mobile games and web/APK APIs. Every module relies strictly on the **Go standard library** — no third-party packages, no heavy runtimes, and single-binary builds out of the box.
+`apk-protocol-lab` is a Go-only monorepo collecting clean, standalone, zero-dependency clients for **Android APKs, mobile games, and Web APIs**. Every module relies strictly on the **Go standard library** — no third-party packages, no heavy runtimes, and single-binary builds out of the box.
 
 ### Why This Repo Exists
 
@@ -39,6 +39,7 @@
 | **Freemake** | Resolve YouTube video, metadata & thumbnail, MP4/M4A download URLs by quality, ID extractor | ![Status](https://img.shields.io/badge/status-egress--dependent-d29922?style=flat-square) | [`freemake-go`](./freemake-go) |
 | **YTDownloaderHub** | Facebook/Instagram/Twitter/Pinterest/Reddit video download, MP3/M4A audio, job status/cancel | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ytdownloaderhub-go`](./ytdownloaderhub-go) |
 | **ImageTools.org** | Extract images API (gallery/Pinterest/Reddit/Twitter), YouTube thumbnails, local PNG ops (grayscale/negate/sepia/threshold/compress) | ![Status](https://img.shields.io/badge/status-partial%20(522)-d29922?style=flat-square) | [`imagetools-go`](./imagetools-go) |
+| **YLnime** | Anime detail, episode list, MP4 streams (`360p`–`1080p`) with link decoder | ![Live](https://img.shields.io/badge/status-live-2EA043?style=flat-square) | [`ylnime-go`](./ylnime-go) |
 
 ---
 
